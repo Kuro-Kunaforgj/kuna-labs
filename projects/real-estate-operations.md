@@ -1,6 +1,6 @@
 # SPJ sales operations
 
-SPJ Developers · professional work · Java · MySQL · Power BI
+SPJ Developers · Sales Operations & Data Analyst – Database & Application Development · Java · MySQL · Power BI
 
 **100,000+ records**
 

@@ -1,6 +1,6 @@
 # Kuro companion robot
 
-Kunaforgj · personal build · Jetson Orin Nano · Python · OpenCV · ESP32
+Kunaforgj · Founder & Robotics Developer · Jetson Orin Nano · Python · OpenCV · ESP32
 
 **Working prototype**
 

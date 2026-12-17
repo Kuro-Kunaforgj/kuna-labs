@@ -1,18 +1,26 @@
 # Inventory and fulfillment
 
-Sri Harsha Enterprises · synthetic demonstration · SQL · Excel · Power BI
+Sri Harsha Enterprises · Sales and Data Analyst – Inventory & Business Systems · SQL · Excel · Power BI
 
-**76.2% unit fill rate in simulation**
+**23,000+ sales records**
 
-## Can inventory balance even when customer demand goes unmet?
+## How did we keep stock counts current as purchases and sales came in?
 
-My reporting work covered stock, suppliers, distribution and order fulfillment. I reconstructed these relationships using 48 fictional SKUs and 3,778 orders.
+I led the team that built a sales and inventory application for a distributor of biodegradable tableware and food products. The system connected 23,000+ sales records with customers, suppliers, invoices, payments and outstanding balances.
 
 ## Result
 
-All 576 monthly stock balances reconcile. The example still has a shortfall of 22,868 units across the year.
+Each purchase increased stock and each sale reduced it. This reduced manual inventory work. I connected Power BI directly to the database, shortening the time needed to prepare sales and inventory reports.
 
 [Read the runnable example](../analysis/inventory.sql)
+
+## Access and reporting
+
+I set permissions by employee responsibility. Four Power BI dashboards compared sales and distributor performance with targets and prior periods. I used SQL and Excel to reconcile source records and flag about 20 dispatch, delivery and payment discrepancies each month.
+
+## What the simulation demonstrates
+
+The public example uses 48 fictional products and 3,778 simulated orders. All 576 monthly stock balances reconcile, yet only 76.2% of requested units shipped. A balanced ledger alone cannot tell a manager whether customers received what they ordered.
 
 ## Reconcile each product
 
@@ -62,6 +70,6 @@ I would sort SKUs by unfilled quantity and compare their receipt dates with the 
 
 ## Evidence and scope
 
-Deterministic inventory simulation rerun from the portfolio code. All figures are fictional and separate from employer results.
+The system and 23,000+ sales records describe my work at Sri Harsha. All dashboard orders, stock balances and fulfillment figures come from a separate synthetic dataset.
 
 [All projects](../README.md)

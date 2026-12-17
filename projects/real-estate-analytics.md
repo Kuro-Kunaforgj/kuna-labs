@@ -1,6 +1,6 @@
 # Real estate sales dashboard
 
-SPJ Developers · reporting reconstruction · SQL · Excel · Power BI
+SPJ Developers · Sales Operations & Data Analyst – Database & Application Development · simulated dashboard · SQL · Excel · Power BI
 
 **720 simulated plots**
 

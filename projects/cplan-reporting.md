@@ -1,6 +1,6 @@
 # CPlan reporting
 
-WPI graduate assistant · Excel · Office Scripts
+WPI Business School · Graduate Assistant – Data Analytics & Automation · Excel · Office Scripts
 
 **10 academic programs**
 

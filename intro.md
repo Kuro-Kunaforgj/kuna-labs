@@ -1,10 +1,24 @@
 # KUNA / LABS · Tharun Kuna
 
+**Data Analyst | Business Intelligence | Data Engineering & Automation**
+
 I build data systems and use them to answer operational questions. My work spans SQL, Python, Power BI, Excel automation, application development and robotics.
 
 [LinkedIn](https://www.linkedin.com/in/tharun-kuna-kunaforgj) · [GitHub](https://github.com/Kuro-Kunaforgj)
 
+## Experience
+
+- **Calcaio L.L.C.** · Data Analyst Intern
+- **WPI Business School** · Graduate Assistant – Data Analytics & Automation
+- **Sri Harsha Enterprises** · Sales and Data Analyst – Inventory & Business Systems
+- **SPJ Developers** · Sales Operations & Data Analyst – Database & Application Development
+- **Kunaforgj** · Founder & Robotics Developer
+- **Independent freelance projects** · Data & Business Applications Developer
+- **WPI Small Business Digitalization Initiative** · Digital Transformation Coordinator & Specialist
+
 ## Start here
+
+- [Sri Harsha inventory system](projects/inventory-analytics.md) · I led the team that built an inventory and sales system for 23,000+ sales records. Purchases and sales updated stock automatically. I connected four Power BI dashboards directly to the database.
 
 - **[SPJ sales operations](projects/real-estate-operations.md)** · I designed the database and application for a team migration from paper through Excel to MySQL. The system supported 100,000+ records and about 25 internal users.
 - **[CPlan reporting](projects/cplan-reporting.md)** · I automated curriculum planning for 500+ students monthly across 10 programs. I estimate preparation time fell by about 90%.

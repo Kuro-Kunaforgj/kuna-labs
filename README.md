@@ -1,10 +1,24 @@
 # KUNA / LABS · Tharun Kuna
 
+**Data Analyst | Business Intelligence | Data Engineering & Automation**
+
 I build data systems and use them to answer operational questions. My work spans SQL, Python, Power BI, Excel automation, application development and robotics.
 
 [LinkedIn](https://www.linkedin.com/in/tharun-kuna-kunaforgj) · [GitHub](https://github.com/Kuro-Kunaforgj)
 
+## Experience
+
+- **Calcaio L.L.C.** · Data Analyst Intern
+- **WPI Business School** · Graduate Assistant – Data Analytics & Automation
+- **Sri Harsha Enterprises** · Sales and Data Analyst – Inventory & Business Systems
+- **SPJ Developers** · Sales Operations & Data Analyst – Database & Application Development
+- **Kunaforgj** · Founder & Robotics Developer
+- **Independent freelance projects** · Data & Business Applications Developer
+- **WPI Small Business Digitalization Initiative** · Digital Transformation Coordinator & Specialist
+
 ## Start here
+
+- [Sri Harsha inventory system](projects/inventory-analytics.md) · I led the team that built an inventory and sales system for 23,000+ sales records. Purchases and sales updated stock automatically. I connected four Power BI dashboards directly to the database.
 
 - **[SPJ sales operations](projects/real-estate-operations.md)** · I designed the database and application for a team migration from paper through Excel to MySQL. The system supported 100,000+ records and about 25 internal users.
 - **[CPlan reporting](projects/cplan-reporting.md)** · I automated curriculum planning for 500+ students monthly across 10 programs. I estimate preparation time fell by about 90%.
@@ -59,8 +73,8 @@ Open [index.html](index.html) locally after downloading the repository to search
 | [Disaster severity](projects/disaster-severity.md) | 3 proposed classes | Project proposal |
 | [Global sales reconciliation](projects/global-sales.md) | 830 orders · 51,317 units | Academic team analysis |
 | [Blinkit delivery timing](projects/blinkit.md) | 9,494 orders · 3,525 riders | Academic team analysis |
-| [Inventory and fulfillment](projects/inventory-analytics.md) | 76.2% unit fill rate in simulation | Sri Harsha Enterprises · synthetic demonstration |
-| [Real estate sales dashboard](projects/real-estate-analytics.md) | 720 simulated plots | SPJ Developers · reporting reconstruction |
+| [Inventory and fulfillment](projects/inventory-analytics.md) | 23,000+ sales records | Sri Harsha Enterprises · Sales and Data Analyst – Inventory & Business Systems |
+| [Real estate sales dashboard](projects/real-estate-analytics.md) | 720 simulated plots | SPJ Developers · Sales Operations & Data Analyst – Database & Application Development · simulated dashboard |
 | [SDG reporting dashboard](projects/sdg-impact.md) | 1,200 synthetic records | Impact Academy · public dashboard demonstration |
 | [State GDP trends](projects/gdp-analysis.md) | 510 annual observations | Academic visualization |
 | [Product score comparison](projects/product-performance.md) | 6 products · 10 criteria | Academic visualization |
@@ -71,7 +85,7 @@ Open [index.html](index.html) locally after downloading the repository to search
 | Project | Evidence | Scope |
 | --- | --- | --- |
 | [Customer escalation](projects/customer-escalation.md) | 0.9233 holdout AUC | Individual coursework |
-| [CPlan reporting](projects/cplan-reporting.md) | 10 academic programs | WPI graduate assistant |
+| [CPlan reporting](projects/cplan-reporting.md) | 10 academic programs | WPI Business School · Graduate Assistant – Data Analytics & Automation |
 | [SMS classification](projects/sms-classification.md) | 3 model families | Course exercise |
 
 ### Software Studio
@@ -79,8 +93,8 @@ Open [index.html](index.html) locally after downloading the repository to search
 | Project | Evidence | Scope |
 | --- | --- | --- |
 | [Impact Academy](projects/impact-academy.md) | 4-person team | WPI team proposal and prototype |
-| [SPJ sales operations](projects/real-estate-operations.md) | 100,000+ records | SPJ Developers · professional work |
-| [Varaha POS](projects/varaha-pos.md) | ₹501 closing float | Personal application |
+| [SPJ sales operations](projects/real-estate-operations.md) | 100,000+ records | SPJ Developers · Sales Operations & Data Analyst – Database & Application Development |
+| [Varaha POS](projects/varaha-pos.md) | ₹501 closing float | Independent freelance projects · Data & Business Applications Developer |
 | [Retail database](projects/retail-database.md) | 9 tables | Course exercise |
 | [Engineering project database](projects/engineering-project-database.md) | 14 tables | Five-person course project |
 | [Retail security planning](projects/retail-security-planning.md) | 10 proposed indicators | Target case study · academic team lead |
@@ -92,4 +106,4 @@ Open [index.html](index.html) locally after downloading the repository to search
 
 | Project | Evidence | Scope |
 | --- | --- | --- |
-| [Kuro companion robot](projects/kuro-companion-robot.md) | Working prototype | Kunaforgj · personal build |
+| [Kuro companion robot](projects/kuro-companion-robot.md) | Working prototype | Kunaforgj · Founder & Robotics Developer |

@@ -1,6 +1,6 @@
 # Varaha POS
 
-Personal application · Flutter · Dart · Retail operations
+Independent freelance projects · Data & Business Applications Developer · Flutter · Dart · Retail operations
 
 **₹501 closing float**
 
