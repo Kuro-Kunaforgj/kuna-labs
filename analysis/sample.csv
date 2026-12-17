@@ -1,0 +1,6 @@
+Order ID,Order Amount (INR),Order Date,Order Status
+A,150,2024-01-01,Delivered
+A,150,2024-01-01,Delivered
+B,250,2024-01-02,In transit
+B,250,2024-01-03,Delivered
+C,100,2024-01-03,Cancelled

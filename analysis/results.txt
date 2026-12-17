@@ -1,0 +1,5 @@
+Rows and unique orders 11867 10000
+All-status amounts in INR by row and by order 18743281 15836756
+Difference in INR 2906525
+IDs with conflicting values for Order Date 108
+IDs with conflicting values for Order Status 3

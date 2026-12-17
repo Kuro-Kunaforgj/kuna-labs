@@ -1,0 +1,14 @@
+*.xlsx
+*.csv
+*.pdf
+*.docx
+*.env*
+*.db
+*.pem
+__pycache__/
+!analysis/sample.csv
+
+.venv/
+.DS_Store
+*.key
+*.sqlite*
